@@ -21,7 +21,7 @@ The lab uses synthetic authentication logs and Windows Security Events to simula
 Identifies five failed login attempts from the same source IP within a ten-minute window.
 
 ## 2. Password-Spraying Detection
-Identifies five or more failed authentication attempts targeting at least five distinct user accounts wihtin ten minutes.
+Identifies five or more failed authentication attempts targeting at least five distinct user accounts within ten minutes.
 
 ## 3. Suspicious Windows Privilege Changes
 Correlates Windows Event IDs 4720 and 4732 to identify newly created user accounts added to the local Administrators group within ten minutes.
